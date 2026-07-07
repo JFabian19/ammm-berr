@@ -1,27 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&family=Inter:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
   /* CAMBIA AQUÍ LAS TIPOGRAFÍAS DEL MENÚ (Usa Google Fonts) */
-  --font-sans: "Nunito", "Inter", system-ui, -apple-system, sans-serif;
-  --font-title: "Chewy", sans-serif;   /* Tipografía para Títulos (ej. Chewy, Playfair, etc.) */
-  --font-category: "Fredoka", sans-serif; /* Tipografía para Categorías */
-  --font-dish: "Quicksand", sans-serif;     /* Tipografía para Platos y Precios */
-  --font-slogan: "Quicksand", sans-serif;  /* Tipografía para Eslogans/Marquee (ej. Quicksand) */
+  --font-sans: "Oswald", "Inter", system-ui, -apple-system, sans-serif;
+  --font-title: "Bebas Neue", "Anton", sans-serif;   /* Tipografía para Títulos */
+  --font-category: "Bebas Neue", "Anton", sans-serif; /* Tipografía para Categorías */
+  --font-dish: "Oswald", sans-serif;     /* Tipografía para Platos y Precios */
+  --font-slogan: "Merriweather", serif;  /* Tipografía para Eslogans/Marquee (ej. Quicksand) */
   
   /* CAMBIA AQUÍ LOS COLORES DEL MENÚ (Usa formato HEX) */
-  --color-primary: #E91E63;      /* Color principal de la marca (Fucsia/Magenta) */
-  --color-secondary: #8BC34A;    /* Color de acento/secundario (Verde Kiwi) */
-  --color-dark: #4A148C;         /* Color de texto oscuro principal (Morado Oscuro) */
-  --color-light: #FDF2F8;        /* Color de fondo del body (Rosa Pálido) */
+  --color-primary: #c42127;      /* Color principal (Rojo) */
+  --color-secondary: #d4af37;    /* Color secundario (Dorado) */
+  --color-dark: #1a1a1a;         /* Color oscuro */
+  --color-light: #424242;        /* Color de fondo */
   
-  --shadow-glass: 0 8px 32px 0 rgba(233, 30, 99, 0.08);
-  --glass-bg: rgba(255, 255, 255, 0.95);
-  --glass-border: rgba(255, 255, 255, 0.4);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+  --glass-bg: rgba(66, 66, 66, 0.95);
+  --glass-border: rgba(255, 255, 255, 0.15);
 }
 
 body {
-  background-color: var(--color-light);
+  background-color: #121212;
   color: var(--color-dark);
   -webkit-font-smoothing: antialiased;
   font-family: var(--font-sans);
